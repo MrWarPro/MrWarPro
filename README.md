@@ -1,6 +1,6 @@
 ### Hi, I'm Vinh Nguyen
 
-Software architect and writer at **[vinhtn.me](https://vinhtn.me)**, and founder of **[@stewie-sh](https://github.com/stewie-sh)**.
+Generalist Software Architect and Writer at **[vinhtn.me](https://vinhtn.me)**, and Creator of **[@stewie-sh](https://github.com/stewie-sh)**.
 
 After 12+ years across C#/.NET, TypeScript, Python, and F#, most of my writing and open-source work focuses on a practical problem: as AI coding agents make generating syntax cheap, human review, clear domain boundaries, and verifiable specifications become the real bottleneck.
 
