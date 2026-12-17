@@ -6,6 +6,7 @@ After 12+ years across C#/.NET, TypeScript, Python, and F#, most of my writing a
 
 #### Selected Writing ([vinhtn.me/writing](https://vinhtn.me/writing/))
 
+- [What Happens at Exactly 12%? Raising "The WHY" Above the Code](https://vinhtn.me/writing/fsadvent-2026-raising-the-why-above-the-code/) — Lifting business rules from C# comments into two-layer F# and a browser-compiled ROP board *(F# Advent 2026)*.
 - [The Peninsula Pattern: Functional Architecture in Imperfect Systems](https://vinhtn.me/writing/the-peninsula-pattern-and-imperfect-code/) — Isolating high-stakes business rules from imperative I/O without a rewrite.
 - [You Can't Document Your Way Out of Comprehension Debt](https://vinhtn.me/writing/cant-document-your-way-out-of-comprehension-debt/) — Why writing more docs inherits the exact gap it tries to close.
 - [Compaction Amnesia Is Why You Keep Re-Explaining](https://vinhtn.me/writing/compaction-amnesia/) — What coding agents silently discard during compaction, and a local-first way to preserve it.
